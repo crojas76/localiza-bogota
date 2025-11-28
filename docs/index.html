@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Localiza Bogotá — Juego</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>¡Localiza Bogotá!</h1>
+    <p class="small">Selecciona el sitio que te piden y marca en el mapa la ubicación que crees correcta.</p>
+  </header>
+
+  <section id="controls">
+    <label>Alias (visible en el ranking)</label><br>
+    <input id="alias" placeholder="tu alias (ej: cesar01)" />
+
+    <label>Sitio a ubicar</label><br>
+    <select id="sitioSelect">
+      <option value="">Cargando sitios...</option>
+    </select>
+
+    <div class="coords">
+      <label>Coordenadas seleccionadas</label><br>
+      <input id="coords" readonly placeholder="Haz clic en el mapa" />
+    </div>
+
+    <button id="btnRegister">Registrar Alias</button>
+    <button id="btnEnviar" disabled>Enviar respuesta</button>
+
+    <div id="status" class="small"></div>
+  </section>
+
+  <section id="mapContainer">
+    <div id="map"></div>
+  </section>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Supabase -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <!-- App script -->
+  <script src="index.js"></script>
+</body>
+</html>

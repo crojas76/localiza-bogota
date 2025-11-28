@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Dashboard — Resultados</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header><h1>Dashboard: Resultados y Ranking</h1></header>
+
+  <section id="statsBar" class="small">
+    <span id="countBadge">Cargando...</span>
+    <span id="lastUpdated"></span>
+  </section>
+
+  <section>
+    <h2>Mapa</h2>
+    <div id="mapDashboard"></div>
+  </section>
+
+  <section>
+    <h2>Ranking por Precisión</h2>
+    <table id="rankingTable">
+      <thead><tr><th>#</th><th>Alias</th><th>Sitio</th><th>Distancia (m)</th><th>Puntaje</th><th>Fecha</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- libs -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
